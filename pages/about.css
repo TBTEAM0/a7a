@@ -1,0 +1,179 @@
+:root {
+    --main_color: #2563eb 
+}
+.about-page{
+
+    min-height:100vh;
+
+    padding:120px 20px 60px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+   background:
+    linear-gradient(
+        rgba(0,0,0,.45),
+        rgba(0,0,0,.45)
+    ),
+    url("images/aols.png");
+
+}
+
+
+.about-box{
+
+    background:rgba(255, 253, 253, 0.18);
+
+    backdrop-filter:blur(12px);
+
+    max-width:1000px;
+
+    width:100%;
+
+    padding:50px;
+
+    border-radius:30px;
+
+    text-align:center;
+
+    box-shadow:0 20px 50px rgba(0,0,0,.15);
+
+}
+
+
+
+.about-icon i{
+
+    font-size:70px;
+
+    color:#2563eb;
+
+    margin-bottom:20px;
+
+}
+
+
+
+.about-box h1{
+
+    font-size:45px;
+
+    color:#2563eb;
+
+    margin-bottom:20px;
+
+}
+
+
+
+.about-box>p{
+
+    color:white;
+
+    font-size:18px;
+
+    line-height:1.8;
+
+}
+
+
+
+.about-cards{
+
+    margin-top:40px;
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:25px;
+
+}
+
+
+
+.about-card{
+
+    background:#f1f5f9;
+
+    padding:30px;
+
+    border-radius:20px;
+
+    transition:.3s;
+
+}
+
+.about-card p {
+    color: var(--main_color);
+}
+.about-card h3 {
+    color: var(--main_color);
+}
+
+.about-card:hover{
+
+    background:#2563eb;
+
+    color:white;
+
+    transform:translateY(-8px);
+
+}
+
+.about-card:hover h3{
+    color: white;
+}
+
+.about-card:hover p{
+    color: white;
+}
+
+.about-card i{
+
+    font-size:40px;
+
+    color:#2563eb;
+
+    margin-bottom:15px;
+
+}
+
+
+
+.about-card:hover i{
+
+    color:white;
+
+}
+
+
+
+@media(max-width:768px){
+
+
+.about-box{
+
+    padding:30px 20px;
+
+}
+
+
+.about-box h1{
+
+    font-size:32px;
+
+}
+
+
+.about-cards{
+
+    grid-template-columns:1fr;
+
+}
+
+
+}

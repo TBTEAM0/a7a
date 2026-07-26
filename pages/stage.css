@@ -1,0 +1,253 @@
+/* =========================
+   STAGE PAGES
+========================= */
+
+:root {
+    --main_color: #2563eb ;
+}
+.stage-page{
+
+    min-height:100vh;
+
+    padding:120px 20px 60px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+     background:
+    linear-gradient(
+        rgba(0,0,0,.45),
+        rgba(0,0,0,.45)
+    ),
+    url("images/aols.png");
+
+}
+
+
+
+.stage-box{
+
+    
+
+    width:100%;
+    max-width:700px;
+   background:rgba(247, 247, 247, 0.18);
+
+    backdrop-filter:blur(12px);
+
+    padding:35px 25px;
+
+    text-align:center;
+
+    border-radius:20px;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.15);
+
+    transition:.3s;
+
+    border-radius:20px;
+    padding:35px;
+  
+
+}
+
+
+
+.stage-box i{
+
+    font-size:70px;
+
+    color:#2563eb;
+
+    margin-bottom:20px;
+
+}
+
+
+
+.stage-box h1{
+
+    font-size:45px;
+
+    color:#2563eb;
+
+    margin-bottom:20px;
+
+}
+
+
+
+.stage-box p{
+
+    font-size:18px;
+
+    line-height:1.8;
+
+    color:#2563eb;
+
+}
+
+.stage-box p{
+
+    font-size:18px;
+
+    line-height:1.8;
+
+    color:#e6e6e6;
+
+}
+
+
+
+/* SUBJECTS */
+
+.subjects{
+
+    margin-top:40px;
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+    color: #2563eb;
+
+    gap:25px;
+
+}
+
+
+
+.subjects div{
+
+    background:#7a7c80;
+
+    padding:30px;
+
+    border-radius:20px;
+
+    transition:.3s;
+
+}
+
+
+
+.subjects div:hover{
+
+    background:rgba(247, 247, 247, 0.18);
+
+    color:rgb(0, 0, 0);
+
+    transform:translateY(-8px);
+    
+
+}
+
+
+
+.subjects h3{
+    color:var(--main_color);
+
+    font-size:25px;
+
+    margin-bottom:10px;
+
+}
+
+.subjects p {
+    color: white ;
+}
+
+.subjects :hover p{
+
+    color: gold;
+
+}
+
+.subjects :hover h3{
+
+    color: white;
+
+}
+/* TABLET */
+
+@media(max-width:768px){
+
+
+.stage-box{
+
+    padding:35px 25px;
+
+}
+
+
+
+.stage-box h1{
+
+    font-size:35px;
+
+}
+
+
+
+.subjects{
+
+    grid-template-columns:1fr;
+
+}
+
+
+
+}
+
+
+
+
+/* MOBILE */
+
+@media(max-width:480px){
+
+
+.stage-page{
+
+    padding:110px 15px 40px;
+
+}
+
+
+
+.stage-box{
+
+    border-radius:20px;
+
+    padding:25px 15px;
+
+}
+
+
+
+.stage-box i{
+
+    font-size:55px;
+
+}
+
+
+
+.stage-box h1{
+
+    font-size:28px;
+
+}
+
+
+
+.stage-box p{
+
+    font-size:15px;
+
+}
+
+
+}
